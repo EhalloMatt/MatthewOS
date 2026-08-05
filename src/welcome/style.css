@@ -1,0 +1,167 @@
+window {
+    background: #10131a;
+    color: #f5f7fa;
+}
+
+headerbar {
+    background: #151923;
+    border-bottom: 1px solid alpha(#ffffff, 0.08);
+    box-shadow: none;
+}
+
+.header-title {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.header-subtitle {
+    color: #8f9bb3;
+    font-size: 11px;
+}
+
+.sidebar {
+    background: #151923;
+}
+
+.brand-logo,
+.hero-logo,
+.about-logo {
+    background: linear-gradient(135deg, #4f7cff, #6f52ff);
+    border-radius: 999px;
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 800;
+    min-width: 66px;
+    min-height: 66px;
+}
+
+.hero-logo {
+    font-size: 38px;
+    min-width: 86px;
+    min-height: 86px;
+}
+
+.about-logo {
+    font-size: 42px;
+    min-width: 96px;
+    min-height: 96px;
+}
+
+.brand-name {
+    font-size: 21px;
+    font-weight: 750;
+}
+
+.brand-tagline {
+    color: #8f9bb3;
+    font-size: 11px;
+}
+
+.navigation-list {
+    background: transparent;
+}
+
+.navigation-row {
+    background: transparent;
+    border-radius: 10px;
+    margin-bottom: 4px;
+}
+
+.navigation-row:hover {
+    background: alpha(#ffffff, 0.06);
+}
+
+.navigation-row:selected {
+    background: alpha(#4f7cff, 0.22);
+    color: #ffffff;
+}
+
+.sidebar-version {
+    color: #68738a;
+    font-size: 11px;
+}
+
+.page-content {
+    padding: 42px;
+}
+
+.hero-section {
+    margin-bottom: 6px;
+}
+
+.page-title {
+    font-size: 30px;
+    font-weight: 750;
+}
+
+.page-subtitle {
+    color: #9ca7bb;
+    font-size: 15px;
+}
+
+.content-card {
+    background: #1a1f2b;
+    border: 1px solid alpha(#ffffff, 0.08);
+    border-radius: 18px;
+    padding: 24px;
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.setting-row {
+    padding-top: 16px;
+    padding-bottom: 16px;
+}
+
+.setting-title {
+    font-size: 15px;
+    font-weight: 650;
+}
+
+.setting-description {
+    color: #929db2;
+    font-size: 13px;
+}
+
+.status-icon {
+    color: #6f8fff;
+}
+
+.status-message {
+    color: #a7b3c8;
+}
+
+.primary-button {
+    background: linear-gradient(135deg, #4f7cff, #6f52ff);
+    border-radius: 999px;
+    color: #ffffff;
+    font-weight: 700;
+    min-height: 42px;
+    padding-left: 22px;
+    padding-right: 22px;
+}
+
+.primary-button:hover {
+    background: #6389ff;
+}
+
+.secondary-button {
+    background: #252b3a;
+    border: 1px solid alpha(#ffffff, 0.10);
+    border-radius: 999px;
+    min-height: 42px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.about-name {
+    font-size: 28px;
+    font-weight: 750;
+}
+
+separator {
+    background: alpha(#ffffff, 0.08);
+}
