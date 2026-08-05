@@ -1,0 +1,14 @@
+git
+curl
+wget
+btop
+fastfetch
+htop
+flatpak
+timeshift
+gparted
+gnome-disk-utility
+vlc
+openssh-client
+python3
+python3-pip
